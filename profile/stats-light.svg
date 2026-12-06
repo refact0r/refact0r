@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">refact0r&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 4929, Total Commits  (last year) : 1536, Total PRs: 78, Total Issues: 30, Contributed to (last year): 11</desc>
+        <desc id="descId">Total Stars Earned: 4931, Total Commits  (last year) : 1536, Total PRs: 78, Total Issues: 30, Contributed to (last year): 11</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 37.68214498617811;
+        stroke-dashoffset: 37.68180718595119;
       }
     }
   
@@ -155,7 +155,7 @@
         x="224.01"
         y="12.5"
         data-testid="stars"
-      >4929</text>
+      >4931</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
